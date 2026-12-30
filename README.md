@@ -50,8 +50,8 @@ Mudar só o nome de alguém mantém os times. Adicionar, remover ou trocar a ped
 Precisa do [Node.js](https://nodejs.org) 22 ou mais novo. Não há variáveis de ambiente.
 
 ```bash
-git clone https://github.com/FelipeAriki/sorteador-futsal.git
-cd sorteador-futsal
+git clone https://github.com/FelipeAriki/webapp-sorteador-futsal.git
+cd webapp-sorteador-futsal
 npm install
 npm run dev
 ```
